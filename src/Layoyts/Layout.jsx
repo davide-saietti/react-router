@@ -6,7 +6,10 @@ export default function Layout(){
     return(
         <>
         <Header/>
+        <main className="container d-flex p-5" >
         <Outlet/>
+
+        </main>
         <Footer/>
         
         </>
